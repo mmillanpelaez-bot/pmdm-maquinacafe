@@ -22,7 +22,7 @@ class MyViewModel : ViewModel() {
         CoffeeType("Café con Leche", 1.30),
         CoffeeType("Cappuccino", 1.50)
     )
-    val monedasAdmitidas = listOf(0.20, 0.50, 1.00, 2.00)
+    val monedasAdmitidas = listOf(0.10, 0.20, 0.50, 1.00, 2.00)
 
     var estado by mutableStateOf<CoffeeMachineState>(CoffeeMachineState.Idle)
         private set
